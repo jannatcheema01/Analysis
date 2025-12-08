@@ -1,3 +1,3 @@
 # Data Science
 
-Check out these Data Analysis projects here
+Check out these Data Science projects here
